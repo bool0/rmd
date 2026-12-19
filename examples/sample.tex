@@ -1,0 +1,55 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb}
+\title{A Short Note on Linear Regression\\ 线性回归小记}
+\author{rmd example}
+\date{\today}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This example shows the \LaTeX{} subset rmd understands: sections, lists, tables,
+equations, theorems and footnotes. 中文与 English 可以混排。
+\end{abstract}
+
+\section{Model}
+We observe pairs $(x_i, y_i)$ for $i = 1, \dots, n$ and fit
+\begin{equation}
+  y_i = \beta_0 + \beta_1 x_i + \varepsilon_i, \qquad \varepsilon_i \sim \mathcal{N}(0, \sigma^2).
+\end{equation}
+The least-squares estimates are\footnote{Derived by setting the gradient of the squared error to zero.}
+\begin{align*}
+  \hat\beta_1 &= \frac{\sum_i (x_i - \bar x)(y_i - \bar y)}{\sum_i (x_i - \bar x)^2}, \\
+  \hat\beta_0 &= \bar y - \hat\beta_1 \bar x.
+\end{align*}
+
+\subsection{假设 Assumptions}
+\begin{itemize}
+  \item 线性：$\mathbb{E}[y \mid x]$ 是 $x$ 的线性函数。
+  \item Independent errors with constant variance.
+  \item \textbf{Optional:} normal errors, for exact confidence intervals.
+\end{itemize}
+
+\begin{theorem}[Gauss--Markov]
+Under the assumptions above, the least-squares estimator is the best linear unbiased estimator.
+\end{theorem}
+
+\section{Example data}
+\begin{table}[h]
+\centering
+\begin{tabular}{lcc}
+\toprule
+Group & $n$ & $\hat\beta_1$ \\
+\midrule
+A & 30 & 0.82 \\
+B & 45 & 1.10 \\
+\bottomrule
+\end{tabular}
+\caption{Made-up numbers for illustration only.}
+\end{table}
+
+\begin{enumerate}
+  \item Plot the data first.
+  \item Fit the model and check the residuals.
+\end{enumerate}
+
+\end{document}

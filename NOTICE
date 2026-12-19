@@ -1,0 +1,52 @@
+rmd — read and annotate Markdown / LaTeX on a reMarkable tablet
+Copyright 2026 The rmd Authors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+rmd is an independent project. It is not affiliated with, endorsed by, or
+sponsored by reMarkable AS. "reMarkable" is a trademark of reMarkable AS and is
+used here only to describe compatibility.
+
+-------------------------------------------------------------------------------
+Third-party components
+-------------------------------------------------------------------------------
+The single-file app (rmd.html) embeds the following components. Their full
+license texts are in vendor/licenses/ and are also embedded in rmd.html.
+
+markdown-it 14.1.0                 MIT
+  Copyright (c) 2014 Vitaly Puzrin, Alex Kocharin.
+  https://github.com/markdown-it/markdown-it
+
+markdown-it-footnote 3.0.3         MIT
+  Copyright (c) 2014-2015 Vitaly Puzrin, Alex Kocharin.
+  https://github.com/markdown-it/markdown-it-footnote
+
+markdown-it-task-lists 2.1.1       ISC
+  Copyright (c) 2016, Revin Guillen
+  https://github.com/revin/markdown-it-task-lists
+
+MathJax 3.2.2 (tex-svg-full)       Apache License 2.0
+  Copyright (c) The MathJax Consortium
+  https://github.com/mathjax/MathJax
+
+pdfmake 0.2.20                     MIT
+  Copyright (c) 2014-2015 bpampuch
+  https://github.com/bpampuch/pdfmake
+  The pdfmake browser build bundles further npm packages (among them
+  @foliojs-fork/pdfkit, @foliojs-fork/fontkit, @foliojs-fork/linebreak,
+  iconv-lite and xmldoc), all under permissive licenses (MIT, ISC, BSD-style
+  or zlib). See pdfmake's package.json and the notices kept in its build.
+
+Noto Sans SC (Regular, Bold)       SIL Open Font License 1.1
+  Copyright 2014-2021 Adobe (http://www.adobe.com/).
+  "Noto" is a trademark of Google Inc.
+  rmd embeds subsets of these fonts (GBK / GB2312 characters). The font
+  license declares no Reserved Font Name. The fonts remain under the OFL; the
+  OFL does not extend to the rest of rmd.
+
+DejaVu Sans, DejaVu Sans Mono      Bitstream Vera Fonts License + public domain
+  Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.
+  Copyright (c) 2006 by Tavmjong Bah. All Rights Reserved.
+  DejaVu changes are in the public domain.
+  rmd embeds subsets of these fonts under their original names, which contain
+  neither "Bitstream" nor "Vera".

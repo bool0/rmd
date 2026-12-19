@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="150" viewBox="0 0 420 150" font-family="sans-serif" font-size="14">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#333"/></marker></defs>
+  <g fill="#fff" stroke="#333" stroke-width="1.5">
+    <rect x="10" y="50" width="110" height="46" rx="8"/><rect x="155" y="50" width="110" height="46" rx="8"/><rect x="300" y="50" width="110" height="46" rx="8"/>
+  </g>
+  <g text-anchor="middle" fill="#111"><text x="65" y="78">Read 阅读</text><text x="210" y="78">Annotate 批注</text><text x="355" y="78">Review 复习</text></g>
+  <g stroke="#333" stroke-width="1.5" fill="none" marker-end="url(#a)">
+    <path d="M120 73H153"/><path d="M265 73H298"/><path d="M355 96C355 140 65 140 65 98"/>
+  </g>
+</svg>
