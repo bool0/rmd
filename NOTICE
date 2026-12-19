@@ -10,8 +10,10 @@ used here only to describe compatibility.
 -------------------------------------------------------------------------------
 Third-party components
 -------------------------------------------------------------------------------
-The single-file app (rmd.html) embeds the following components. Their full
-license texts are in vendor/licenses/ and are also embedded in rmd.html.
+The single-file app (rmd.html) embeds the following components, unmodified
+except that fonts are subset. Their full license texts are in vendor/licenses/
+and are also embedded in rmd.html; vendor/README.md records each file's source
+URL, version and checksum.
 
 markdown-it 14.1.0                 MIT
   Copyright (c) 2014 Vitaly Puzrin, Alex Kocharin.
@@ -28,14 +30,18 @@ markdown-it-task-lists 2.1.1       ISC
 MathJax 3.2.2 (tex-svg-full)       Apache License 2.0
   Copyright (c) The MathJax Consortium
   https://github.com/mathjax/MathJax
+  The combined component includes mhchemParser (Copyright Martin Hensel,
+  Apache-2.0) and mj-context-menu (Apache-2.0); see
+  vendor/licenses/THIRD-PARTY-mathjax-bundle.txt.
 
 pdfmake 0.2.20                     MIT
   Copyright (c) 2014-2015 bpampuch
   https://github.com/bpampuch/pdfmake
-  The pdfmake browser build bundles further npm packages (among them
-  @foliojs-fork/pdfkit, @foliojs-fork/fontkit, @foliojs-fork/linebreak,
-  iconv-lite and xmldoc), all under permissive licenses (MIT, ISC, BSD-style
-  or zlib). See pdfmake's package.json and the notices kept in its build.
+  The pdfmake browser build bundles about 70 further npm packages, among
+  them @foliojs-fork/pdfkit, @foliojs-fork/fontkit, @foliojs-fork/linebreak,
+  iconv-lite, xmldoc, sax, core-js, buffer, pako and svg-to-pdfkit, under
+  MIT, ISC, BSD-3-Clause and zlib licenses. Their copyright notices and
+  license texts are in vendor/licenses/THIRD-PARTY-pdfmake-bundle.txt.
 
 Noto Sans SC (Regular, Bold)       SIL Open Font License 1.1
   Copyright 2014-2021 Adobe (http://www.adobe.com/).

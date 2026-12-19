@@ -136,9 +136,11 @@ def build(out):
 
     # 单独分发 rmd.html 时也要带上许可证与声明
     notices = [("LICENSE (rmd, Apache-2.0)", ROOT / "LICENSE"), ("NOTICE", ROOT / "NOTICE"), ("DISCLAIMER", ROOT / "DISCLAIMER.md")]
-    notices += [(p.name, p) for p in sorted((VENDOR / "licenses").glob("LICENSE-*"))]
+    notices += [(p.name, p) for p in sorted((VENDOR / "licenses").iterdir()) if p.is_file()]
     text = "\n".join(f"===== {title} =====\n{p.read_text(encoding='utf-8')}" for title, p in notices)
-    parts.append("<!--\n" + text.replace("--", "- -") + "\n-->")
+    while "--" in text:          # HTML 注释里不能出现 "--"
+        text = text.replace("--", "- -")
+    parts.append("<!--\n" + text + "\n-->")
     notice = json.dumps((ROOT / "NOTICE").read_text(encoding="utf-8")).replace("</", "<\\/")
     parts.append(f'<script type="application/json" id="notice">{notice}</script>')
 
